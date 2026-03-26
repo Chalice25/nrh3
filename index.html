@@ -64,7 +64,7 @@
             // --- 6. โหลดรูปภาพผัง (Texture Mapping) ---
             const loader = new THREE.TextureLoader();
             // *** สำคัญ: เปลี่ยนตรงนี้เป็นชื่อไฟล์รูปภาพที่คุณอัปโหลด ***
-            loader.load('navaraj_plan.png', (texture) => {
+            loader.load('navaraj_plan', (texture) => {
                 
                 // --- ส่วนที่ 1: พื้น (Floor) ---
                 const floorGeometry = new THREE.PlaneGeometry(30, 20); // ปรับขนาดพื้นตามต้องการ
